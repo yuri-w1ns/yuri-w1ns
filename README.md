@@ -2,9 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,55:0a6e6b,100:0abab5&height=180&section=header&text=W1ns&fontSize=60&fontColor=ffffff&fontAlignY=35&desc=Frontend%20developer%20from%20another%20planet&descAlignY=58&descSize=18" width="100%" />
 
-### Hi, I'm Yuri 👋
-Frontend developer · React · TypeScript · Next.js<br/>
-Turkmenistan · **open to remote work**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=0ABAB5&center=true&vCenter=true&width=520&lines=React+%C2%B7+Next.js+%C2%B7+TypeScript;Building+procurement+%26+logistics+platforms;Open+to+remote+work+%F0%9F%8C%8D" />
 
 <a href="mailto:yuriywins@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=81d8d0" /></a>
 <a href="https://www.linkedin.com/in/yuri-w1ns"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=81d8d0" /></a>
@@ -12,56 +10,39 @@ Turkmenistan · **open to remote work**
 
 </div>
 
-I build production web apps with **React**, **Next.js** and **TypeScript**, and I'm growing into full-stack: Node.js, Express, PostgreSQL, Prisma, Supabase.
-I care about clean architecture, accessibility, SEO and UI that feels smooth.
+### 🟢 Now building
+- **Healthcare procurement platform**: tenders, sealed bids, auto-generated contracts
+- **Freight forwarding dashboard**: shipments, payments, roles
 
-🔭 **Now:** building procurement (tender) and logistics platforms: bidding flows, role-based access, auto-generated contracts, shipments and payments.
+### ✅ Shipped
 
----
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://crctelecom.vercel.app"><img src="crc-telecom.jpg" /></a>
+<h4>CRC Telecom <sub>· client project</sub></h4>
+Bilingual corporate site for a Canadian telecom integrator. SEO, accessibility, GSAP animations.<br/><br/>
+<a href="https://crctelecom.vercel.app"><img src="https://img.shields.io/badge/Live-0abab5?style=flat-square&logo=vercel&logoColor=white" /></a>
+<img src="https://img.shields.io/badge/Next.js_15-0d1117?style=flat-square&logo=nextdotjs" />
+<img src="https://img.shields.io/badge/TypeScript-0d1117?style=flat-square&logo=typescript" />
+</td>
+<td width="50%" valign="top">
+<!-- <a href="https://winfinity-w1ns.vercel.app"><img src="winfinity.png" /></a> -->
+<h4>Winfinity <sub>· pet project</sub></h4>
+RPG productivity tracker: tasks give XP, stats decay without activity, AI mentor gives daily quests.<br/><br/>
+<a href="https://winfinity-w1ns.vercel.app"><img src="https://img.shields.io/badge/Demo-0abab5?style=flat-square&logo=vercel&logoColor=white" /></a>
+<img src="https://img.shields.io/badge/React_19-0d1117?style=flat-square&logo=react" />
+<img src="https://img.shields.io/badge/Supabase-0d1117?style=flat-square&logo=supabase" />
+</td>
+</tr>
+</table>
 
-### ⭐ Featured work
-
-#### [CRC Telecom](https://crctelecom.vercel.app) · commercial project
-Bilingual (FR-CA / EN) corporate website for a communications and security integrator in Canada and the US.
-- 30+ localized pages from reusable templates: 9 services, 5 industries, 4 service areas
-- Quote and support forms: Zod validation on client and server, Cloudflare Turnstile, emails via Resend
-- Quebec Law 25 cookie consent, GA4 loads only after consent
-- SEO: hreflang, canonical, JSON-LD (LocalBusiness, Service, FAQPage), sitemap
-- Accessibility: keyboard navigation, visible focus, reduced-motion support
-- Motion: canvas signal-wave hero, GSAP + Lenis scroll
-
-`Next.js 15` `React 19` `TypeScript` `Tailwind 4` `next-intl` `GSAP` `Zod` `Vercel`
-
-<!-- <img src="assets/crc-telecom.png" width="100%" /> -->
-
-#### [Winfinity](https://winfinity-w1ns.vercel.app) · pet project · [try the demo, no signup](https://winfinity-w1ns.vercel.app)
-Gamified productivity tracker: tasks and habits give XP, four character stats decay without activity, an AI mentor suggests daily quests.
-- XP is calculated by a Postgres trigger, not the client: no cheating through the API
-- Row Level Security on every table; Gemini key stays on the server behind a Vercel Function with a daily limit
-- Optimistic UI, friends, weekly leagues, push reminders, PWA, light/dark themes
-- Business logic in pure functions covered by Vitest; CI and DB migrations via GitHub Actions
-
-`React 19` `Zustand` `Supabase` `PostgreSQL` `Gemini API` `Vitest` `GitHub Actions`
-
-<!-- <img src="assets/winfinity.png" width="100%" /> -->
-
----
-
-### 💼 More commercial work (private repos)
-
-- **Healthcare procurement platform**: tenders, sealed bids, auto-generated contracts, 3 languages. `React 19` `Express 5` `Prisma` `PostgreSQL` `CI`
-- **Freight forwarding dashboard**: shipments, payments, role-based access. `React 19` `TypeScript` `Tailwind 4` `shadcn/ui`
-
-### 🧪 Side projects
-
-- **[W1NS beatmaker site](https://w1ns-site.vercel.app)**: music portfolio with a working drum machine on the Web Audio API. `React` `Vite`
+🎹 Also: [W1NS beatmaker site](https://w1ns-site.vercel.app) with a working drum machine on Web Audio API
 
 ### 🛠 Stack
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css,tailwind,vite,nodejs,express,postgres,prisma,supabase,git,githubactions,vercel&theme=dark" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css,tailwind,vite,nodejs,express,postgres,prisma,supabase,git,githubactions,vercel&theme=dark&perline=8" />
 
-### 🎧 Off-screen
-
-Programmer by day, beatmaker by night: trap, rage and ambient in FL Studio.
+<sub>🎧 Programmer by day, beatmaker by night: trap, rage, ambient in FL Studio</sub>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0abab5,45:0a6e6b,100:0d1117&height=100&section=footer" width="100%" />
