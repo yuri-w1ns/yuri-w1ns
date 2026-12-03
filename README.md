@@ -27,7 +27,7 @@ Bilingual corporate site for a Canadian telecom integrator. SEO, accessibility, 
 <img src="https://img.shields.io/badge/TypeScript-0d1117?style=flat-square&logo=typescript" />
 </td>
 <td width="50%" valign="top">
-<!-- <a href="https://winfinity-w1ns.vercel.app"><img src="winfinity.png" /></a> -->
+<a href="https://winfinity-w1ns.vercel.app"><img src="https://raw.githubusercontent.com/yuri-w1ns/Winfinity/main/docs/screenshots/tasks.webp" /></a>
 <h4>Winfinity <sub>· pet project</sub></h4>
 RPG productivity tracker: tasks give XP, stats decay without activity, AI mentor gives daily quests.<br/><br/>
 <a href="https://winfinity-w1ns.vercel.app"><img src="https://img.shields.io/badge/Demo-0abab5?style=flat-square&logo=vercel&logoColor=white" /></a>
