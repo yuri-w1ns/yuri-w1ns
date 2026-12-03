@@ -10,9 +10,11 @@
 
 </div>
 
-### 🟢 Now building
-- **Healthcare procurement platform**: tenders, sealed bids, auto-generated contracts
-- **Freight forwarding dashboard**: shipments, payments, roles
+### 🛠 Stack
+
+<div align="center">
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css,tailwind,vite,nodejs,express,postgres,prisma,supabase,git,githubactions,vercel&theme=dark&perline=8" />
+</div>
 
 ### ✅ Shipped
 
@@ -35,13 +37,21 @@ RPG productivity tracker: tasks give XP, stats decay without activity, AI mentor
 <img src="https://img.shields.io/badge/Supabase-0d1117?style=flat-square&logo=supabase" />
 </td>
 </tr>
+<tr>
+<td colspan="2" align="center" valign="top">
+<a href="https://w1ns-site.vercel.app"><img src="w1ns-site.jpg" width="50%" /></a>
+<h4>W1NS <sub>· beatmaker site</sub></h4>
+Music portfolio with a working drum machine on Web Audio API.<br/><br/>
+<a href="https://w1ns-site.vercel.app"><img src="https://img.shields.io/badge/Live-0abab5?style=flat-square&logo=vercel&logoColor=white" /></a>
+<img src="https://img.shields.io/badge/React-0d1117?style=flat-square&logo=react" />
+<img src="https://img.shields.io/badge/Web_Audio_API-0d1117?style=flat-square&logo=audiomack" />
+</td>
+</tr>
 </table>
 
-🎹 Also: [W1NS beatmaker site](https://w1ns-site.vercel.app) with a working drum machine on Web Audio API
-
-### 🛠 Stack
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css,tailwind,vite,nodejs,express,postgres,prisma,supabase,git,githubactions,vercel&theme=dark&perline=8" />
+### 🟢 Now building
+- **Healthcare procurement platform**: tenders, sealed bids, auto-generated contracts
+- **Freight forwarding dashboard**: shipments, payments, roles
 
 <sub>🎧 Programmer by day, beatmaker by night: trap, rage, ambient in FL Studio</sub>
 
