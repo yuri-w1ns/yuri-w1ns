@@ -5,7 +5,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=0ABAB5&center=true&vCenter=true&width=520&lines=React+%C2%B7+Next.js+%C2%B7+TypeScript;Building+procurement+%26+logistics+platforms;Open+to+remote+work+%F0%9F%8C%8D" />
 
 <a href="mailto:yuriywins@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=81d8d0" /></a>
-<a href="https://www.linkedin.com/in/yuri-w1ns"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=81d8d0" /></a>
+<a href="https://www.linkedin.com/in/yuri-w1ns"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzgxZDhkMCIgZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNC45ODh2NS43NTN6TTUuMzM3IDcuNDMzYy0xLjE0NCAwLTIuMDYzLS45MjYtMi4wNjMtMi4wNjUgMC0xLjEzOC45Mi0yLjA2MyAyLjA2My0yLjA2MyAxLjE0IDAgMi4wNjQuOTI1IDIuMDY0IDIuMDYzIDAgMS4xMzktLjkyNSAyLjA2NS0yLjA2NCAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2BCg%3D%3D" /></a>
 <a href="https://t.me/yuri_w1ns"><img src="https://img.shields.io/badge/Telegram-0d1117?style=for-the-badge&logo=telegram&logoColor=81d8d0" /></a>
 
 </div>
@@ -53,6 +53,6 @@ Music portfolio with a working drum machine on Web Audio API.<br/><br/>
 - **Healthcare procurement platform**: tenders, sealed bids, auto-generated contracts
 - **Freight forwarding dashboard**: shipments, payments, roles
 
-<sub>🎧 Programmer by day, beatmaker by night: trap, rage, ambient in FL Studio</sub>
+<sub>🎧 I also make music in FL Studio</sub>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0abab5,45:0a6e6b,100:0d1117&height=100&section=footer" width="100%" />
